@@ -13,10 +13,10 @@ Teaching in a Digital Age - Second Edition by Anthony William (Tony) Bates is li
 
 私の翻訳も、Creative Commons Attribution-NonCommercial 4.0 International Licenseで配布しています。
 
-[オリジナルページ](https://pressbooks.bccampus.ca/teachinginadigitalagev2/chapter/8-7-2-emerging-technologies-virtual-augmented-mixed-reality/)
-
 
 ***
+[オリジナルページ](https://pressbooks.bccampus.ca/teachinginadigitalagev2/chapter/8-7-2-emerging-technologies-virtual-augmented-mixed-reality/)
+
 # 8.7.b. Emerging technologies: virtual and augmented reality
 
 8.7.b. 新しいテクノロジー：仮想現実と拡張現実
