@@ -11,8 +11,7 @@
 
 Teaching in a Digital Age - Second Edition by Anthony William (Tony) Bates is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License, except where otherwise noted.
 
-私の翻訳も、Creative Commons Attribution-NonCommercial 4.0 International Licenseで配布しています。
-
+私の翻訳も、Creative Commons Attribution-NonCommercial 4.0 International Licenseで配布しています。この翻訳を利用するときは、原著のクレジットに加え、 やのせん@yanosen_jp のクレジットを必ず入れてください。
 
 ***
 [オリジナルページ](https://pressbooks.bccampus.ca/teachinginadigitalagev2/chapter/8-7-2-emerging-technologies-virtual-augmented-mixed-reality/)
